@@ -1,0 +1,36 @@
+﻿lab,experiment,param,result,iterations,n_f,n_grad,mse,psnr
+1,exp1_small_step,delta=0.01091,[0.504300; 0.537030] p=0,1,4,0,,
+1,exp2_large_step,delta=1.09100,[0.050000; 1.595300] p=0,0,3,0,,
+1,exp3_x0_3.0,x0=3.0,[0.050000; 1.363500] p=1,5,7,0,,
+2,exp1_dich_1e-6,eps=1e-6,x*=0.521343,19,39,0,0.0031634102,
+2,exp1_gold_1e-6,eps=1e-6,x*=0.521343,26,29,0,0.0031634102,
+2,exp2_bad_delta,delta=eps,[0.521293; 0.521393],500,1001,0,0.0031634102,
+2,exp3_manual_sigma,sigma=0.3,,0,0,0,0.0053179867,22.7425
+2,exp3_manual_sigma,sigma=0.5,,0,0,0,0.0031905348,24.9614
+2,exp3_manual_sigma,sigma=0.8,,0,0,0,0.0050287021,22.9854
+2,exp3_manual_sigma,sigma=1.5,,0,0,0,0.0099252084,20.0326
+3,exp1_nm_small,step=0.2210,(2.250000; 0.171921),91,174,0,0.0006623656,
+3,exp1_nm_large,step=1.9887,(2.250000; 0.171929),73,139,0,0.0006623656,
+3,exp2_powell_cycle1,1st cycle,d1=7+24+1 d2=3+19+1 d3=4+20+1,1,81,0,0.0006638791,
+3,exp3_powell_tol_1e-7,tol=1e-7,(2.249982; 0.171934),51,3462,0,0.0006623658,
+3,exp4_1d_vs_2d,sigma_r=0.171920,sigma_s=2.249997,23,26,0,0.0006623656,31.7890
+4,exp1_kappa49_gd,lam=6,conv=1,640,641,641,,
+4,exp1_kappa49_hb,lam=6,conv=1,257,258,258,,
+4,exp1_kappa49_nag,lam=6,conv=1,102,103,103,,
+4,exp2_div_2.1_L,h=2.1/L,E(49)=2.723551e+03,49,50,50,,
+4,exp3_lambda_psnr,lam=0.0500,,0,0,0,0.0040908262,23.8819
+4,exp3_lambda_psnr,lam=0.1846,,0,0,0,0.0032649919,24.8612
+4,exp3_lambda_psnr,lam=0.2400,,0,0,0,0.0033248970,24.7822
+4,exp3_lambda_psnr,lam=1.0000,,0,0,0,0.0060973934,22.1486
+4,exp3_lambda_psnr,lam=5.0000,,0,0,0,0.0136426671,18.6510
+5,exp1_wrong_stop,grad_E<=1e-6,conv=0 ||g||=1.2674,199,200,200,,
+5,exp2_growth_2,growth=2,viol=2.052e-03,7,7,613,,
+5,exp2_growth_100,growth=100,viol=1.330e-09,5,5,468,,
+5,exp3_conditioning,s=0 r=1,L=4.4764 h=2.234e-01,0,1,68,,
+5,exp3_conditioning,s=1 r=10,L=22.4764 h=4.449e-02,1,2,168,,
+5,exp3_conditioning,s=2 r=100,L=202.4764 h=4.939e-03,2,3,268,,
+5,exp3_conditioning,s=3 r=1000,L=2002.4764 h=4.994e-04,3,4,368,,
+5,exp3_conditioning,s=4 r=10000,L=20002.4764 h=4.999e-05,4,5,468,,
+5,exp3_conditioning,s=5 r=100000,L=200002.4764 h=5.000e-06,5,6,568,,
+5,exp3_conditioning,s=6 r=1000000,L=2000002.4764 h=5.000e-07,6,7,668,,
+5,exp4_active_map,tol=1e-12,zero=22 one=407 free=15955,0,0,0,,
